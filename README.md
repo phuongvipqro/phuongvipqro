@@ -3,7 +3,7 @@
 ## 👋 Giới thiệu về tôi  
 Xin chào và cảm ơn bạn đã ghé thăm trang cá nhân của tôi! Tôi là Đậu Trọng Phương, một lập trình viên đam mê công nghệ với hơn 2 năm kinh nghiệm trong lập trình web và phát triển phần mềm. Mỗi ngày, tôi đều cố gắng tìm kiếm những cơ hội để học hỏi, sáng tạo và phát triển bản thân để có thể áp dụng những công nghệ mới nhất vào công việc. Hành trình sự nghiệp của tôi không chỉ là việc viết mã mà còn là việc giải quyết những bài toán khó qua công nghệ.
 
-Tôi đam mê xây dựng các ứng dụng web hiệu quả, dễ sử dụng và có thể mở rộng, từ giao diện người dùng cho đến việc tối ưu hóa các quy trình backend và cơ sở dữ liệu. Mỗi dự án là một thử thách mới và tôi luôn sẵn sàng đón nhận, khám phá và học hỏi từ đó.
+Tôi đam mê xây dựng các ứng dụng web hiệu quả, dễ sử dụng và có thể mở rộng, từ giao diện người dùng cho đến việc tối ưu hóa các quy trình Front-end. Mỗi dự án là một thử thách mới và tôi luôn sẵn sàng đón nhận, khám phá và học hỏi từ đó.
 
 ## 🎯 **Sứ mệnh và tầm nhìn**  
 Mục tiêu của tôi là phát triển những ứng dụng không chỉ hoạt động mượt mà mà còn mang lại giá trị thực tế cho người sử dụng. Tôi luôn tin rằng công nghệ không chỉ là công cụ, mà còn là cầu nối giữa con người với nhau, giữa các dịch vụ với nhau. Vì thế, việc hiểu rõ nhu cầu của người dùng và phát triển những sản phẩm đáp ứng nhu cầu đó là điều tôi luôn đặt lên hàng đầu. 
